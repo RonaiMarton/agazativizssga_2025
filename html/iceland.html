@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<!-- 1.feladat magyar -->
+<html lang="hu">
+<head>
+    <!-- 3.feladat osszekotni html-t css-sel -->
+    <link rel="stylesheet" href="iceland.css"> 
+    <meta charset="UTF-8">
+    <!-- 2.feladat bongeszocim -->
+    <title>Izland csodai</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <script src="bootstrap.min.js"></script>
+</head>
+<body>
+    <!-- 4.feladat osztalyadas -->
+    <div class="container">
+
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#">Iceland</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="#tortenelem">Történelem</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#termeszet">Természeti csodák</a></li>
+                        <!-- 6.feladat navgomb hozzaadasa -->
+                        <li class="nav-item"><a class="nav-link" href="#golden">Golden Circle</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#forrasok">Forrasok</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <section id="bevezeto">
+            <div class="hero">
+                <div class="container">
+                    <!-- 7.feladat atiras -->
+                    <h1>Izland csodai</h1>
+                </div>
+            </div>
+        </section>
+
+        <main class="container my-5">
+
+            <section id="tortenelem">
+                <h2>Izland történelme</h2>
+                <!-- 8.feladat forras txt fajl -->
+                <p>Izland történelme a 9. századig nyúlik vissza, amikor norvég vikingek és más skandináv telepesek érkeztek a szigetre.<br>
+930-ban megalapították az Alþinget, a világ egyik legrégebbi parlamentjét.<br> A középkor során Izland norvég, majd dán fennhatóság alá került.<br>
+A 19. és 20. század fordulóján egyre erősödött a függetlenségi mozgalom, amely végül 1944-ben Izland teljes függetlenségéhez vezetett Dániától.
+Az ország azóta is demokratikus berendezkedésű, és gazdaságát főként a halászat, a megújuló energiaforrások és az idegenforgalom határozzák meg.</p>
+            </section>
+
+            <section id="termeszet">
+                <h2>Természeti csodák</h2>
+                <div class="row">
+
+                    <div class="col-md-6">
+                        <div class="card">
+                            <img src="images/northern_lights.jpg" class="card-img-top" alt="Sarki fény">
+                            <div class="card-body">
+                                <h5>Sarki fény</h5>
+                                <p class="card-text">Az északi fény varázslatos természeti jelenség.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 mb-4">
+                        <div class="card">
+                            <img src="images/blue_lagoon.jpg" class="card-img-top" alt="Kék-lagúna">
+                            <div class="card-body">
+                                <h5 class="card-title">Kék-lagúna</h5>
+                                <p class="card-text">Geotermikus fürdő és gyógyhely.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="card">
+                            <img src="images/vatnajokull.jpg" class="card-img-top" alt="Vatnajökull gleccser">
+                            <div class="card-body">
+                                <h5 class="card-title">Vatnajökull gleccser</h5>
+                                <p class="card-text">Európa legnagyobb gleccsere.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- 9.feladat img beillesztes -->
+                     <div class="col-md-6">
+                        <div class="card">
+                            <img src="images/gullfoss.jpg" class="card-img-top" alt="gullfoss">
+                            <div class="card-body">
+                                <h5 class="card-title">Gullfoss vizeses</h5>
+                                <p class="card-text">Izland egyik legnagyobb vizesese.</p>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="col-md-6">
+                        <div class="card">
+                            <img src="images/thingvellir.jpg" class="card-img-top" alt="Thingvellir">
+                            <div class="card-body">
+                                <h5 class="card-title">Þingvellir Nemzeti Park</h5>
+                                <p class="card-text"> Történelmi és geológiai jelentőségű UNESCO Világörökségi helyszín.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card">
+                            <img src="images/reynisfjara.jpg" class="card-img-top" alt="Thingvellir">
+                            <div class="card-body">
+                                <h5 class="card-title">Reynisfjara part</h5>
+                                <p class="card-text"> Híres fekete homokos part lenyűgöző bazaltoszlopokkal.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <section id="golden">
+                <h2>Golden Circle</h2>
+                <!-- 10.feladat table -->
+                 <!-- Golden Circle táblázat:
+Helyszín	    Látogatási idő	    Belépő
+Þingvellir	    2-3 óra	     1000 ISK
+Geysir	        1-2 óra	     Ingyenes
+Gullfoss	    1 óra	     Ingyenes
+
+
+ -->
+                <table class="table table-striped">
+                    <tr>
+                        <td>Helyszín</td>
+                        <td>Látogatási idő</td>
+                        <td>Belépő</td>
+                    </tr>
+                    <tr>
+                        <td>Þingvellir</td>
+                        <td>2-3 óra</td>
+                        <td>1000 ISK</td>
+                    </tr>
+                    <tr>
+                        <td>Geysir</td>
+                        <td>1-2 óra</td>
+                        <td>Ingyenes</td>
+                    </tr>
+                    <tr>
+                        <td>Gullfoss</td>
+                        <td>1 óra</td>
+                        <td>Ingyenes</td>
+                    </tr>
+                </table>
+            </section>
+
+            <section id="forrasok">
+                <h2>Források</h2>
+                <!-- 11.feladat hivatkozasok -->
+                <ol>
+                    <li><a href="https://www.visiticeland.com/" target="_blank">Visit Iceland</a></li>
+                    <li><a href="https://guidetoiceland.is/" target="_blank">Guide to Iceland</a></li>
+                    <li><a href="https://www.inspiredbyiceland.com" target="_blank">Inspired by Iceland</a></li>
+                </ol>
+            </section>
+        </main>
+    </div>
+
+    <script src="bootstrap.min.js"></script>
+</body>
+</html>

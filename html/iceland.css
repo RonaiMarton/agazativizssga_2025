@@ -1,0 +1,70 @@
+/* Alap stílusok */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Hero szekció */
+.hero {
+    /* 5.feladat urlhez adtam a golden circlet */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/golden_circle.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    margin-bottom: 30px;
+    /* 12.feladat a */
+    color: white;
+}
+
+.hero h2 {
+    color: #333;
+}
+
+.hero p {
+    font-size: 1.5rem;
+}
+
+/* Címsorok */
+h2 {
+    color: #2c3e50;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+}
+
+/* Kártya stílusok */
+.card {
+    transition: transform 0.3s;
+    margin-bottom: 20px;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+/* 12.feladat b hover */
+.card:hover {
+    width: 110%;
+    height: 110%;
+}
+/* 12.feladat d */
+.table {
+    margin: 20px 0;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+/* Források stílusok */
+#forrasok a {
+    color: #776e6e;
+    font-style: italic;
+}
+/* 12.feladat 3 */
+#forrasok a:hover {
+    text-decoration: none;
+    color: #3498db;
+}
+/* 12.feladat c */
+h2 {
+    color: #2c3e50;
+    text-decoration: underline;
+    text-decoration-color: #3498db;
+}
+
