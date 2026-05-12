@@ -8,8 +8,9 @@ def kozte(num1):
 
 igaz = 0
 for i in range(0, 151):
-    vizsgalat = kozte(random.randint(1, 12))
-    if vizsgalat == True:
+    # vizsgalat = kozte(random.randint(1, 12))
+    # if vizsgalat == True:
+    if kozte(random.randint(1, 12)) == True:
         igaz += 1
 
 szazalek = igaz / 150 * 100
